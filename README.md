@@ -1,4 +1,3 @@
-
 <h1>💻 Backend Developer</h1>
 
 <div align="left">
@@ -14,7 +13,7 @@
 <blockquote>
 Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니다.<br>
 레거시 서비스 유지보수, 인증/인가, 외부 API 연동, 데이터 처리와 함께 Nginx · SSL · 서버 배포 등 운영 업무를 수행했습니다.<br>
-현재는 <strong>SSAFY에서 Python 기반 알고리즘과 AI를 학습하며</strong> 백엔드 경험 위에 문제 해결 역량을 확장하고 있습니다.
+현재는 <strong>SSAFY에서 Python 기반 알고리즘 · AI와 Django · Vue 풀스택 웹 개발을 학습하며</strong> 백엔드 경험 위에 문제 해결 역량을 확장하고 있습니다.
 </blockquote>
 
 <hr>
@@ -62,12 +61,10 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
-      <td>2026.07.16 ~</td>
-      <td><strong>삼성 청년 SW·AI 아카데미 (SSAFY 16기)</strong></td>
-      <td>Python · AI · 풀스택 웹 개발 교육</td>
+      <td>2026.07.xx ~</td>
+      <td><strong>삼성 청년 SW·AI 아카데미 (SSAFY)</strong></td>
+      <td>Python · AI · 알고리즘 · 풀스택 웹 개발 교육</td>
     </tr>
-  </tbody>
-</table>
   </tbody>
 </table>
 
@@ -140,7 +137,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <th>내용</th>
     </tr>
   </thead>
-    <tbody>
+  <tbody>
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
       <td><strong>SSAFY</strong></td>
@@ -150,14 +147,14 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
       <td><strong>SSAFY</strong></td>
-      <td>AI</td>
-      <td>Python 기반 AI 학습</td>
+      <td>Python</td>
+      <td>알고리즘 문제 풀이를 통한 문법과 문제 해결 역량 강화</td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
       <td><strong>SSAFY</strong></td>
-      <td>Web</td>
-      <td>HTML · CSS · JavaScript · Django · Vue 기반 웹 개발</td>
+      <td>AI</td>
+      <td>Python 기반 AI 학습</td>
     </tr>
   </tbody>
 </table>
@@ -220,6 +217,16 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       </td>
     </tr>
     <tr>
+      <td><strong>Web</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+        <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+        <img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+        <img src="https://img.shields.io/badge/VUE.JS-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js">
+      </td>
+    </tr>
+    <tr>
       <td><strong>Database</strong></td>
       <td>
         <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
@@ -246,6 +253,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <td>
         <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
         <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+        <img src="https://img.shields.io/badge/GITLAB-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
         <img src="https://img.shields.io/badge/INTELLIJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
         <img src="https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
       </td>
