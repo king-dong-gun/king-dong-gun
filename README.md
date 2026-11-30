@@ -213,24 +213,24 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <td>
         <img src="https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
         <img src="https://img.shields.io/badge/SPRING%20SECURITY-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security">
-        <img src="https://img.shields.io/badge/MYBATIS-BE1E2D?style=for-the-badge&logoColor=white" alt="MyBatis">
       </td>
     </tr>
     <tr>
       <td><strong>Web</strong></td>
       <td>
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
         <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
         <img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
         <img src="https://img.shields.io/badge/VUE.JS-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js">
       </td>
     </tr>
     <tr>
-      <td><strong>Database</strong></td>
+      <td><strong>Database / ORM</strong></td>
       <td>
         <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
         <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+        <img src="https://img.shields.io/badge/MYBATIS-BE1E2D?style=for-the-badge&logoColor=white" alt="MyBatis">
       </td>
     </tr>
     <tr>
@@ -238,6 +238,15 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <td>
         <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
         <img src="https://img.shields.io/badge/OAUTH%202.0-EB5424?style=for-the-badge&logoColor=white" alt="OAuth 2.0">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>AI / Data</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+        <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+        <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+        <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
       </td>
     </tr>
     <tr>
