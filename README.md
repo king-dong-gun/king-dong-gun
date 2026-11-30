@@ -10,16 +10,6 @@
 
 <hr>
 
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=king-dong-gun&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=king-dong-gun&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages">
-</div>
-</div>
-
-<hr>
-
 <h2>🧑‍💻 About Me</h2>
 
 <blockquote>
@@ -187,7 +177,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
     <tr>
       <td align="center">
         <a href="https://github.com/PKNU-JavaStudy/mozip_backend">
-          <img src="mozip.png" width="160" alt="mo.zip"><br>
+          <img src="mozip.png" width="160" alt="mo.zip">
         </a>
       </td>
       <td>팀 프로젝트</td>
