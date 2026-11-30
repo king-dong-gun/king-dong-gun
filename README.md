@@ -64,7 +64,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
       <td>2026.07.xx ~</td>
-      <td><strong>삼성 청년 SW·AI 아카데미 (SSAFY)</strong></td>
+      <td><strong>삼성 청년 SW·AI 아카데미 (SSAFY 16기)</strong></td>
       <td>Python · AI · 알고리즘 · 풀스택 웹 개발 교육</td>
     </tr>
   </tbody>
