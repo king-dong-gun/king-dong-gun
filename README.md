@@ -126,6 +126,20 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
   <li>외부 API 장애에 대비한 캐시 기반 조회 및 정기 데이터 갱신 구조 구현</li>
 </ul>
 
+<h3>4. 금융 마이데이터 2.0 전환</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+</p>
+
+<ul>
+  <li>보험사 데이터를 마이데이터 2.0 표준 응답 구조로 변환해 전달하는 중계 서버의 2.0 전환 작업 참여</li>
+  <li>2.0 규격에 맞춰 추가·변경된 API 호출 흐름에 따른 화면(UI) 수정</li>
+  <li>2.0 규격 응답 구조에 대한 연계 테스트 및 정상 동작 검증</li>
+</ul>
+
 <hr>
 
 <h2>📚 Currently Learning</h2>
@@ -186,7 +200,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
     <tr>
       <td align="center"><strong>마이데이터 2.0 고도화</strong></td>
       <td>한화손해보험</td>
-      <td>금융 마이데이터 2.0 대응을 위한 보험 데이터 연계 API 고도화</td>
+      <td>마이데이터 2.0 표준 규격으로 연계하는 중계 서비스 전환</td>
     </tr>
   </tbody>
 </table>
