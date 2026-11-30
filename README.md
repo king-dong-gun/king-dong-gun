@@ -8,6 +8,8 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=king-dong-gun&layout=compact&theme=github_dark&hide_border=true&hide=html,css" alt="Top Languages">
 </div>
 
+<hr>
+
 <br>
 
 <div align="center">
