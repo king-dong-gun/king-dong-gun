@@ -140,7 +140,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <th>내용</th>
     </tr>
   </thead>
-  <tbody>
+    <tbody>
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
       <td><strong>SSAFY</strong></td>
@@ -150,14 +150,14 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
       <td><strong>SSAFY</strong></td>
-      <td>Python</td>
-      <td>알고리즘 문제 풀이를 통한 문법과 문제 해결 역량 강화</td>
+      <td>AI</td>
+      <td>Python 기반 AI 학습</td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
       <td><strong>SSAFY</strong></td>
-      <td>AI</td>
-      <td>Python 기반 AI 학습</td>
+      <td>Web</td>
+      <td>HTML · CSS · JavaScript · Django · Vue 기반 웹 개발</td>
     </tr>
   </tbody>
 </table>
