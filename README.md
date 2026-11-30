@@ -81,6 +81,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
 <h3>1. 레거시 시스템 유지보수 및 인프라 운영</h3>
 
 <p>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
@@ -97,6 +98,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
 <h3>2. 소셜 로그인 기반 QR 민원 접수 시스템 고도화</h3>
 
 <p>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security">
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT">
@@ -114,6 +116,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
 <h3>3. 공공 API 연동 및 데이터 수집 자동화</h3>
 
 <p>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/HttpClient-475569?style=flat-square&logoColor=white" alt="HttpClient">
   <img src="https://img.shields.io/badge/Public%20Data%20Portal-2563EB?style=flat-square&logoColor=white" alt="공공데이터포털">
