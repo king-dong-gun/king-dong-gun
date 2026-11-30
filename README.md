@@ -1,9 +1,11 @@
+<h1>💻 Backend Developer</h1>
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=200&section=header&text=Backend%20Developer&fontSize=45&fontColor=ffffff&fontAlignY=38" width="100%">
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Spring+Boot+Backend+Developer;Learning+Python+%C2%B7+AI+%C2%B7+Vue+at+SSAFY" alt="Typing SVG">
+<div align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=king-dong-gun&theme=github_dark&animation=stagger" alt="GitHub Stats">
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=king-dong-gun&theme=github_dark&animation=draw" alt="GitHub Profile Details">
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=king-dong-gun&layout=compact&theme=github_dark&hide_border=true&hide=html,css" alt="Top Languages">
 </div>
 
 <br>
