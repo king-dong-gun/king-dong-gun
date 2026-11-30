@@ -176,7 +176,6 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <td align="center">
         <a href="https://github.com/PKNU-JavaStudy/mozip_backend">
           <img src="mozip.png" width="160" alt="mo.zip"><br>
-          <strong>mo.zip</strong>
         </a>
       </td>
       <td>팀 프로젝트</td>
