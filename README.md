@@ -45,25 +45,25 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
   <tbody>
     <tr>
       <td><img src="https://img.shields.io/badge/DONE-6B7280?style=flat-square" alt="DONE"></td>
-      <td>2024.01.29 ~ 2024.07.25</td>
+      <td>2024.01.29&nbsp;~&nbsp;2024.07.25</td>
       <td><strong>빅데이터를 활용한 자바 개발자 과정</strong></td>
       <td>Java · Spring 기반 백엔드 개발 교육</td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/DONE-6B7280?style=flat-square" alt="DONE"></td>
-      <td>2024.09.01 ~ 2025.10.01</td>
+      <td>2024.09.01&nbsp;~&nbsp;2025.10.01</td>
       <td><strong>유니버셜리얼타임</strong></td>
       <td>백엔드 개발 · 유지보수 · 인프라 운영</td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/DONE-6B7280?style=flat-square" alt="DONE"></td>
-      <td>2025.12.01 ~ 2026.02.28</td>
+      <td>2025.12.01&nbsp;~&nbsp;2026.02.28</td>
       <td><strong>컨텍터스</strong></td>
       <td>백엔드 개발</td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/ONGOING-22C55E?style=flat-square" alt="ONGOING"></td>
-      <td>2026.07.xx ~</td>
+      <td>2026.07.16&nbsp;~</td>
       <td><strong>삼성 청년 SW·AI 아카데미 (SSAFY 16기)</strong></td>
       <td>Python · AI · 알고리즘 · 풀스택 웹 개발 교육</td>
     </tr>
