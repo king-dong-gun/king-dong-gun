@@ -5,7 +5,7 @@
   <br>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=king-dong-gun&theme=github_dark&animation=draw" alt="GitHub Profile Details">
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=king-dong-gun&layout=compact&theme=github_dark&hide_border=true&hide=html,css" alt="Top Languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=king-dong-gun&theme=github_dark" alt="Top Languages">
 </div>
 
 <hr>
