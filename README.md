@@ -31,6 +31,87 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
 
 <hr>
 
+<h2>🧰 Tech Stack</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>분야</th>
+      <th>스택</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Language</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/JAVA-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+        <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Framework</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+        <img src="https://img.shields.io/badge/SPRING%20SECURITY-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Web</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
+        <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+        <img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+        <img src="https://img.shields.io/badge/VUE.JS-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Database / ORM</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+        <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+        <img src="https://img.shields.io/badge/MYBATIS-BE1E2D?style=for-the-badge&logoColor=white" alt="MyBatis">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Authentication</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
+        <img src="https://img.shields.io/badge/OAUTH%202.0-EB5424?style=for-the-badge&logoColor=white" alt="OAuth 2.0">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>AI / Data</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+        <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+        <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+        <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Infra</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
+        <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+        <img src="https://img.shields.io/badge/SSL-3C873A?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="SSL">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Tools</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+        <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+        <img src="https://img.shields.io/badge/GITLAB-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+        <img src="https://img.shields.io/badge/INTELLIJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
+        <img src="https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
 <h2>💼 Experience</h2>
 
 <table>
@@ -204,87 +285,6 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <td align="center"><strong>마이데이터 2.0 고도화</strong></td>
       <td>한화손해보험</td>
       <td>마이데이터 2.0 표준 규격으로 연계하는 중계 서비스 전환</td>
-    </tr>
-  </tbody>
-</table>
-
-<hr>
-
-<h2>🧰 Tech Stack</h2>
-
-<table>
-  <thead>
-    <tr>
-      <th>분야</th>
-      <th>스택</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Language</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/JAVA-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-        <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Framework</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
-        <img src="https://img.shields.io/badge/SPRING%20SECURITY-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security">
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Web</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
-        <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-        <img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
-        <img src="https://img.shields.io/badge/VUE.JS-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js">
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Database / ORM</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-        <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-        <img src="https://img.shields.io/badge/MYBATIS-BE1E2D?style=for-the-badge&logoColor=white" alt="MyBatis">
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Authentication</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
-        <img src="https://img.shields.io/badge/OAUTH%202.0-EB5424?style=for-the-badge&logoColor=white" alt="OAuth 2.0">
-      </td>
-    </tr>
-    <tr>
-      <td><strong>AI / Data</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-        <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-        <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-        <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Infra</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
-        <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-        <img src="https://img.shields.io/badge/SSL-3C873A?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="SSL">
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Tools</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-        <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-        <img src="https://img.shields.io/badge/GITLAB-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
-        <img src="https://img.shields.io/badge/INTELLIJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
-        <img src="https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
-      </td>
     </tr>
   </tbody>
 </table>
