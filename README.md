@@ -269,7 +269,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <th>프로젝트</th>
       <th>기간</th>
       <th>진행처</th>
-      <th>내용</th>
+      <th width="55%">내용</th>
     </tr>
   </thead>
   <tbody>
@@ -279,7 +279,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
           <img src="mozip.png" width="160" alt="mo.zip">
         </a>
       </td>
-      <td>2024.05.02&nbsp;~&nbsp;2024.07.19</td>
+      <td>2024.05&nbsp;~&nbsp;2024.07</td>
       <td>팀 프로젝트</td>
       <td>개발자와 취업준비생들이 프로젝트를 찾고 참여할 수 있는 협업 플랫폼</td>
     </tr>
@@ -295,7 +295,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
           <img src="festival.png" width="160" alt="축제어때">
         </a>
       </td>
-      <td>2026.12.11&nbsp;~&nbsp;2026.12.23</td>
+      <td>2026.12</td>
       <td>SSAFY 관통 프로젝트 (2인)</td>
       <td>취향 · 시기 점수제 지역축제 추천과 AI 챗봇(주변 정보 · 길찾기 · 여행 일정 에이전트) · Django REST Framework · Vue 3</td>
     </tr>
