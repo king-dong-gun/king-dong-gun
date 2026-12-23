@@ -284,7 +284,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       <td>개발자와 취업준비생들이 프로젝트를 찾고 참여할 수 있는 협업 플랫폼</td>
     </tr>
     <tr>
-      <td align="center"><sub><strong>마이데이터 2.0 고도화</strong></sub></td>
+      <td align="center"><strong>마이데이터&nbsp;2.0&nbsp;고도화</strong></td>
       <td>2025.03&nbsp;~<br>2025.07</td>
       <td>한화손해보험</td>
       <td>마이데이터 2.0 표준 규격으로 연계하는 중계 서비스 전환</td>
