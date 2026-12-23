@@ -297,7 +297,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
       </td>
       <td>2026.12&nbsp;~<br>2026.12</td>
       <td>SSAFY 관통 프로젝트 (2인)</td>
-      <td>취향 · 시기 점수제 지역축제 추천과 AI 챗봇(주변 정보 · 길찾기 · 여행 일정 에이전트) · Django REST Framework · Vue 3</td>
+      <td>취향 · 시기 점수제 지역축제 추천과 AI 챗봇(주변 정보 · 길찾기 · 여행 일정 에이전트)</td>
     </tr>
   </tbody>
 </table>
