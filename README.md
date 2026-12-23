@@ -274,6 +274,15 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
   <tbody>
     <tr>
       <td align="center">
+        <a href="https://github.com/king-dong-gun/festival-recommendation">
+          <img src="festival.png" width="160" alt="축제어때">
+        </a>
+      </td>
+      <td>SSAFY 관통 프로젝트 (2인)</td>
+      <td>취향 · 시기 점수제 지역축제 추천과 AI 챗봇(주변 정보 · 길찾기 · 여행 일정 에이전트) · Django REST Framework · Vue 3</td>
+    </tr>
+    <tr>
+      <td align="center">
         <a href="https://github.com/PKNU-JavaStudy/mozip_backend">
           <img src="mozip.png" width="160" alt="mo.zip">
         </a>
