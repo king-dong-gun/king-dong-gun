@@ -267,6 +267,7 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
   <thead>
     <tr>
       <th>프로젝트</th>
+      <th>기간</th>
       <th>진행처</th>
       <th>내용</th>
     </tr>
@@ -274,26 +275,29 @@ Spring Boot 기반으로 백엔드 개발과 서비스 운영을 경험했습니
   <tbody>
     <tr>
       <td align="center">
-        <a href="https://github.com/king-dong-gun/festival-recommendation">
-          <img src="festival.png" width="160" alt="축제어때">
-        </a>
-      </td>
-      <td>SSAFY 관통 프로젝트 (2인)</td>
-      <td>취향 · 시기 점수제 지역축제 추천과 AI 챗봇(주변 정보 · 길찾기 · 여행 일정 에이전트) · Django REST Framework · Vue 3</td>
-    </tr>
-    <tr>
-      <td align="center">
         <a href="https://github.com/PKNU-JavaStudy/mozip_backend">
           <img src="mozip.png" width="160" alt="mo.zip">
         </a>
       </td>
+      <td>2024.05.02&nbsp;~&nbsp;2024.07.19</td>
       <td>팀 프로젝트</td>
       <td>개발자와 취업준비생들이 프로젝트를 찾고 참여할 수 있는 협업 플랫폼</td>
     </tr>
     <tr>
       <td align="center"><strong>마이데이터 2.0 고도화</strong></td>
+      <td>2025.03&nbsp;~&nbsp;2025.07</td>
       <td>한화손해보험</td>
       <td>마이데이터 2.0 표준 규격으로 연계하는 중계 서비스 전환</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/king-dong-gun/festival-recommendation">
+          <img src="festival.png" width="160" alt="축제어때">
+        </a>
+      </td>
+      <td>2026.12.11&nbsp;~&nbsp;2026.12.23</td>
+      <td>SSAFY 관통 프로젝트 (2인)</td>
+      <td>취향 · 시기 점수제 지역축제 추천과 AI 챗봇(주변 정보 · 길찾기 · 여행 일정 에이전트) · Django REST Framework · Vue 3</td>
     </tr>
   </tbody>
 </table>
